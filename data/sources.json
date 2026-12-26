@@ -1,0 +1,193 @@
+{
+  "generated": "2026-12-26",
+  "note": "Public-domain originals only. No Disney, no modern translations/illustrators. Rights notes are research guidance, not legal advice; verify per file/host and jurisdiction.",
+  "sources": [
+    {
+      "id": "ia-1865-recalled",
+      "title": "Alice's Adventures in Wonderland — 1865 first (recalled) issue scan",
+      "holder": "Internet Archive",
+      "date": "1865",
+      "type": "scan",
+      "url": "https://archive.org/details/bwb_KS-433-462",
+      "notes": "First (recalled) issue of the first edition, printed for Macmillan by Oxford University Press and condemned by author/illustrator; 192 pp., Tenniel illustrator. The real first-edition copy, digitised.",
+      "rights": "Underlying work public domain: Carroll died 1898, Tenniel died 1914 (life+100 exceeded). Check scan/host terms before bulk redistribution.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "ia-1866",
+      "title": "Alice's Adventures in Wonderland — 1866 Macmillan edition scan",
+      "holder": "Internet Archive",
+      "date": "1866",
+      "type": "scan",
+      "url": "https://archive.org/details/alicesadventur00carr",
+      "notes": "Author-approved 1866 London Macmillan edition, forty-two Tenniel illustrations; source of the Wikisource DjVu.",
+      "rights": "Public domain (Carroll d.1898, Tenniel d.1914); Wikisource copy tagged PD life+100 and PD in USA (pre-1931).",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "wikisource-1866-djvu",
+      "title": "Alice's Adventures in Wonderland (1866) DjVu on Wikisource/Commons",
+      "holder": "Wikimedia",
+      "date": "1866",
+      "type": "scan",
+      "url": "https://en.wikisource.org/wiki/File:Lewis_Carroll_-_Alice%27s_Adventures_in_Wonderland.djvu",
+      "notes": "228-page DjVu, 2,357 x 3,522 page images, from Internet Archive alicesadventur00carr.",
+      "rights": "Tagged public domain life+100 / PD-USA on file page.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "gutenberg-11",
+      "title": "Alice's Adventures in Wonderland — Project Gutenberg #11",
+      "holder": "Project Gutenberg",
+      "date": "1865 (ebook 2008)",
+      "type": "text",
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "notes": "Millennium Fulcrum text used for this archive's book/ chapters; credits Arthur DiBianca and David Widger.",
+      "rights": "Project Gutenberg: Public domain in the USA. Carroll d.1898.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "bl-add-ms-46700",
+      "title": "Alice's Adventures Under Ground — British Library Add MS 46700 catalogue",
+      "holder": "British Library",
+      "date": "1862-1864",
+      "type": "manuscript",
+      "url": "https://searcharchives.bl.uk/catalog/032-002102746",
+      "notes": "Autograph manuscript written and illustrated by Carroll for Alice Liddell, presented 26 Nov 1864; 37 illustrations.",
+      "rights": "Catalogue states: Public Domain.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "gutenberg-under-ground",
+      "title": "Alice's Adventures Under Ground — Project Gutenberg #19002",
+      "holder": "Project Gutenberg",
+      "date": "1886 facsimile (ebook 2006)",
+      "type": "text+illustrations",
+      "url": "https://www.gutenberg.org/ebooks/19002",
+      "notes": "Facsimile of original MS book, thirty-seven illustrations by the author, Macmillan 1886.",
+      "rights": "Project Gutenberg: Public domain in the USA.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "wikisource-under-ground",
+      "title": "Alice's Adventures Under Ground — Wikisource",
+      "holder": "Wikimedia",
+      "date": "1864",
+      "type": "text",
+      "url": "https://en.wikisource.org/wiki/Alice%27s_Adventures_Under_Ground",
+      "notes": "Manuscript version presented to Alice Liddell, now British Library Add MS 46700.",
+      "rights": "Wikisource: published before 1931, public domain worldwide, author died at least 100 years ago.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "commons-tenniel",
+      "title": "John Tenniel's illustrations of Alice's Adventures in Wonderland — Commons category",
+      "holder": "Wikimedia Commons",
+      "date": "1865",
+      "type": "illustrations",
+      "url": "https://commons.wikimedia.org/wiki/Category:John_Tenniel%27s_illustrations_of_Alice%27s_Adventures_in_Wonderland",
+      "notes": "226 files including high-resolution Gallica scans (e.g. 1,995 x 2,918); check each file page for exact licence tag.",
+      "rights": "Tenniel died 1914; files tagged PD-old / life+70 or life+100. Verify per file; some colourisations/restorations may carry separate claims.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "gutenberg-looking-glass",
+      "title": "Through the Looking-Glass — Project Gutenberg #12",
+      "holder": "Project Gutenberg",
+      "date": "1871/1872 (ebook 2008)",
+      "type": "text",
+      "url": "https://www.gutenberg.org/files/12/12-h/12-h.htm",
+      "notes": "Sequel text, Millennium Fulcrum edition, fifty Tenniel illustrations in original.",
+      "rights": "Project Gutenberg: Public domain in the USA. Carroll d.1898, Tenniel d.1914.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "ia-looking-glass-1872",
+      "title": "Through the Looking-Glass — 1872 Macmillan scan",
+      "holder": "Internet Archive",
+      "date": "1872 (on sale Dec 1871)",
+      "type": "scan",
+      "url": "https://archive.org/details/throughlooking00carr",
+      "notes": "First edition dated 1872, fifty Tenniel illustrations engraved by Dalziel brothers.",
+      "rights": "Underlying work public domain (Carroll d.1898, Tenniel d.1914). Check host terms.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "gutenberg-nursery",
+      "title": "The Nursery Alice — Project Gutenberg #55040",
+      "holder": "Project Gutenberg",
+      "date": "1889/1890 (ebook 2017)",
+      "type": "text+colour illustrations",
+      "url": "https://www.gutenberg.org/ebooks/55040",
+      "notes": "Twenty coloured enlargements from Tenniel, text adapted by Carroll, cover by E. Gertrude Thomson; mustard/yellow dress colour anchor.",
+      "rights": "Project Gutenberg: Public domain in the USA.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "uf-nursery",
+      "title": "The Nursery Alice (1890) — University of Florida Digital Collections",
+      "holder": "University of Florida",
+      "date": "1890",
+      "type": "scan",
+      "url": "https://ufdc.ufl.edu/UF00076726/00001",
+      "notes": "Baldwin Library copy, Macmillan London 1890, colour wood-engravings.",
+      "rights": "UF: presumed public domain; UF claims no copyright interest.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "va-nursery",
+      "title": "The Nursery Alice — V&A collection record",
+      "holder": "V&A Museum",
+      "date": "1890",
+      "type": "catalogue",
+      "url": "https://collections.vam.ac.uk/item/O1505314/",
+      "notes": "National Art Library copy; notes Tenniel redrew illustrations for colour, Alice in yellow dress.",
+      "rights": "Catalogue/metadata reference; check V&A image terms before reusing their photography.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "met-alice-liddell-1870",
+      "title": "Lewis Carroll, [Alice Liddell], 25 June 1870 — Met Open Access",
+      "holder": "Metropolitan Museum of Art",
+      "date": "1870",
+      "type": "photograph",
+      "url": "https://www.metmuseum.org/art/collection/search/306205",
+      "notes": "Albumen silver print of Alice Liddell at eighteen, object 2013.159.4.",
+      "rights": "Met Open Access: public domain images unrestricted commercial/noncommercial use.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "commons-liddell-sofa",
+      "title": "Edith, Ina and Alice Liddell on a Sofa (1858) — Commons/Met",
+      "holder": "Wikimedia Commons / Met",
+      "date": "1858",
+      "type": "photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Edith,_Ina_and_Alice_Liddell_on_a_Sofa_MET_DP296247.jpg",
+      "notes": "Carroll photograph, Met 2013.159.5, donated via Met Open Access.",
+      "rights": "CC0 1.0 Public Domain Dedication on file page.",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "pdr-under-ground",
+      "title": "Carroll's illustrations for Alice's Adventures Under Ground (1864) — Public Domain Review",
+      "holder": "Public Domain Review",
+      "date": "1864",
+      "type": "illustrations",
+      "url": "https://publicdomainreview.org/collection/carroll-illustrations-for-alice-undergound",
+      "notes": "All thirty-seven sepia-ink manuscript illustrations browsable/downloadable.",
+      "rights": "Underlying manuscript public domain (Carroll d.1898; BL catalogue PD).",
+      "verified": "2026-12-26"
+    },
+    {
+      "id": "upenn-online-books",
+      "title": "Alice's Adventures in Wonderland — Online Books Page (UPenn)",
+      "holder": "University of Pennsylvania",
+      "date": "1865-",
+      "type": "bibliography",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/work?id=olbp101918",
+      "notes": "Index of lifetime editions (1866, 1867, 1869, 1872...) with archive.org/HathiTrust links.",
+      "rights": "Bibliographic index; linked editions vary — verify each.",
+      "verified": "2026-12-26"
+    }
+  ]
+}
