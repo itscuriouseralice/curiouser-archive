@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER V. Advice from a Caterpillar
 
+[← Chapter 4](chapter-04.md) · [All chapters](README.md) · [Chapter 6 →](chapter-06.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-05.html)
+
 The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice.
 
 “Who are *you?*” said the Caterpillar.
@@ -77,6 +79,10 @@ But, now that I’m perfectly sure I have none,
 
                 Why, I do it again and again.”
 
+![Caterpillar — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_15.png?width=700)
+
+*Caterpillar — John Tenniel, 1865*
+
 “You are old,” said the youth, “as I mentioned before,
 
                 And have grown most uncommonly fat;
@@ -142,6 +148,10 @@ The Caterpillar was the first to speak.
 Alice said nothing: she had never been so much contradicted in her life before, and she felt that she was losing her temper.
 
 “Are you content now?” said the Caterpillar.
+
+![Father William headstand — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_16.png?width=700)
+
+*Father William headstand — John Tenniel, 1865*
 
 “Well, I should like to be a *little* larger, sir, if you wouldn’t mind,” said Alice: “three inches is such a wretched height to be.”
 

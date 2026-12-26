@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER VII. A Mad Tea-Party
 
+[← Chapter 6](chapter-06.md) · [All chapters](README.md) · [Chapter 8 →](chapter-08.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-07.html)
+
 There was a table set out under a tree in front of the house, and the March Hare and the Hatter were having tea at it: a Dormouse was sitting between them, fast asleep, and the other two were using it as a cushion, resting their elbows on it, and talking over its head. “Very uncomfortable for the Dormouse,” thought Alice; “only, as it’s asleep, I suppose it doesn’t mind.”
 
 The table was a large one, but the three were all crowded together at one corner of it: “No room! No room!” they cried out when they saw Alice coming. “There’s *plenty* of room!” said Alice indignantly, and she sat down in a large arm-chair at one end of the table.
@@ -65,6 +67,10 @@ Alice had been looking over his shoulder with some curiosity. “What a funny wa
 
 “Why should it?” muttered the Hatter. “Does *your* watch tell you what year it is?”
 
+![Tea party — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_25.png?width=700)
+
+*Tea party — John Tenniel, 1865*
+
 “Of course not,” Alice replied very readily: “but that’s because it stays the same year for such a long time together.”
 
 “Which is just the case with *mine*,” said the Hatter.
@@ -119,6 +125,10 @@ You know the song, perhaps?”
 
 Like a tea-tray in the sky.
 
+![Hatter — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_26.png?width=700)
+
+*Hatter — John Tenniel, 1865*
+
                                                                                 Twinkle, twinkle—’”
 
 Here the Dormouse shook itself, and began singing in its sleep “*Twinkle, twinkle, twinkle, twinkle*—” and went on so long that they had to pinch it to make it stop.
@@ -172,6 +182,10 @@ Alice tried to fancy to herself what such an extraordinary way of living would b
 “You mean you can’t take *less*,” said the Hatter: “it’s very easy to take *more* than nothing.”
 
 “Nobody asked *your* opinion,” said Alice.
+
+![Dormouse in teapot — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_27.png?width=700)
+
+*Dormouse in teapot — John Tenniel, 1865*
 
 “Who’s making personal remarks now?” the Hatter asked triumphantly.
 

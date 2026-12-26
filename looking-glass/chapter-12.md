@@ -31,6 +31,10 @@ So Alice hunted among the chessmen on the table till she had found the Red Queen
 
 “Snowdrop, my pet!” she went on, looking over her shoulder at the White Kitten, which was still patiently undergoing its toilet, “when _will_ Dinah have finished with your White Majesty, I wonder? That must be the reason you were so untidy in my dream—Dinah! do you know that you’re scrubbing a White Queen? Really, it’s most disrespectful of you!
 
+![The Red King asleep — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Red_King_sleeping.jpg?width=700)
+
+*The Red King asleep — John Tenniel, 1871 (Wikimedia Commons)*
+
 “And what did _Dinah_ turn to, I wonder?” she prattled on, as she settled comfortably down, with one elbow in the rug, and her chin in her hand, to watch the kittens. “Tell me, Dinah, did you turn to Humpty Dumpty? I _think_ you did—however, you’d better not mention it to your friends just yet, for I’m not sure.
 
 “By the way, Kitty, if only you’d been really with me in my dream, there was one thing you _would_ have enjoyed—I had such a quantity of poetry said to me, all about fishes! To-morrow morning you shall have a real treat. All the time you’re eating your breakfast, I’ll repeat ‘The Walrus and the Carpenter’ to you; and then you can make believe it’s oysters, dear!
@@ -46,6 +50,10 @@ In an evening of July—
 Children three that nestle near,  
 Eager eye and willing ear,  
 Pleased a simple tale to hear—
+
+![The chessmen — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Chessmen.jpg?width=700)
+
+*The chessmen — John Tenniel, 1871 (Wikimedia Commons)*
 
 Long has paled that sunny sky:  
 Echoes fade and memories die.  

@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER VIII. The Queen’s Croquet-Ground
 
+[← Chapter 7](chapter-07.md) · [All chapters](README.md) · [Chapter 9 →](chapter-09.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-08.html)
+
 A large rose-tree stood near the entrance of the garden: the roses growing on it were white, but there were three gardeners at it, busily painting them red. Alice thought this a very curious thing, and she went nearer to watch them, and just as she came up to them she heard one of them say, “Look out now, Five! Don’t go splashing paint over me like that!”
 
 “I couldn’t help it,” said Five, in a sulky tone; “Seven jogged my elbow.”
@@ -39,6 +41,10 @@ When the procession came opposite to Alice, they all stopped and looked at her, 
 
 “My name is Alice, so please your Majesty,” said Alice very politely; but she added, to herself, “Why, they’re only a pack of cards, after all. I needn’t be afraid of them!”
 
+![Painting roses — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_28.png?width=700)
+
+*Painting roses — John Tenniel, 1865*
+
 “And who are *these?*” said the Queen, pointing to the three gardeners who were lying round the rose-tree; for, you see, as they were lying on their faces, and the pattern on their backs was the same as the rest of the pack, she could not tell whether they were gardeners, or soldiers, or courtiers, or three of her own children.
 
 “How should *I* know?” said Alice, surprised at her own courage. “It’s no business of *mine*.”
@@ -66,6 +72,10 @@ The Knave did so, very carefully, with one foot.
 “Are their heads off?” shouted the Queen.
 
 “Their heads are gone, if it please your Majesty!” the soldiers shouted in reply.
+
+![Queen and gardeners — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_29.png?width=700)
+
+*Queen and gardeners — John Tenniel, 1865*
 
 “That’s right!” shouted the Queen. “Can you play croquet?”
 
@@ -95,6 +105,10 @@ The chief difficulty Alice found at first was in managing her flamingo: she succ
 
 The players all played at once without waiting for turns, quarrelling all the while, and fighting for the hedgehogs; and in a very short time the Queen was in a furious passion, and went stamping about, and shouting “Off with his head!” or “Off with her head!” about once in a minute.
 
+![Flamingo croquet — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_30.png?width=700)
+
+*Flamingo croquet — John Tenniel, 1865*
+
 Alice began to feel very uneasy: to be sure, she had not as yet had any dispute with the Queen, but she knew that it might happen any minute, “and then,” thought she, “what would become of me? They’re dreadfully fond of beheading people here; the great wonder is, that there’s any one left alive!”
 
 She was looking about for some way of escape, and wondering whether she could get away without being seen, when she noticed a curious appearance in the air: it puzzled her very much at first, but, after watching it a minute or two, she made it out to be a grin, and she said to herself “It’s the Cheshire Cat: now I shall have somebody to talk to.”
@@ -122,6 +136,10 @@ The Queen smiled and passed on.
 “Don’t be impertinent,” said the King, “and don’t look at me like that!” He got behind Alice as he spoke.
 
 “A cat may look at a king,” said Alice. “I’ve read that in some book, but I don’t remember where.”
+
+![Cat's head and executioner — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_31.png?width=700)
+
+*Cat's head and executioner — John Tenniel, 1865*
 
 “Well, it must be removed,” said the King very decidedly, and he called the Queen, who was passing at the moment, “My dear! I wish you would have this cat removed!”
 

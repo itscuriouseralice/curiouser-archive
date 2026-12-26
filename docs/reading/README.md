@@ -3,8 +3,8 @@
 I was seven for the first one. I'm grown now — start with the fall.
 
 Two books. One rabbit hole, one mirror. Read them here, chapter by chapter.
-Tenniel's originals are catalogued separately — a calmer reading experience
-than a raw scan.
+Tenniel's engravings are inline in every chapter below — and in the
+[illustrated web edition](https://curiouseralice.com/read/) on curiouseralice.com.
 
 > “Curiouser and curiouser!” — and then, six years later, through the glass.
 
@@ -54,7 +54,8 @@ Chess, mirror-logic, Humpty Dumpty, and the question of who dreamed it all.
 ## How to read
 
 - One chapter a day is the house rule. They were written to be savoured.
-- Tenniel's engravings are listed in [the 42 illustrations](../tenniel-42.md);
+- Tenniel's engravings appear inline in each chapter; all 42 Wonderland
+  illustrations are listed in [the 42 illustrations](../tenniel-42.md);
   scanned originals are linked in [sources](../sources.md).
 - Both texts: Project Gutenberg #11 and #12, public domain in the USA.
   Carroll died 1898; Tenniel died 1914. Rights notes: [rights](../rights.md).

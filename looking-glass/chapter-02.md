@@ -75,6 +75,10 @@ This sounded a very good reason, and Alice was quite pleased to know it. “I ne
 
 “Are there any more people in the garden besides me?” Alice said, not choosing to notice the Rose’s last remark.
 
+![The Tiger-lily — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Tiger-lily.jpg?width=700)
+
+*The Tiger-lily — John Tenniel, 1871 (Wikimedia Commons)*
+
 “There’s one other flower in the garden that can move about like you,” said the Rose. “I wonder how you do it—” (“You’re always wondering,” said the Tiger-lily), “but she’s more bushy than you are.”
 
 “Is she like me?” Alice asked eagerly, for the thought crossed her mind, “There’s another little girl in the garden, somewhere!”
@@ -130,6 +134,10 @@ Alice didn’t dare to argue the point, but went on: “—and I thought I’d t
 “No, I shouldn’t,” said Alice, surprised into contradicting her at last: “a hill _can’t_ be a valley, you know. That would be nonsense—”
 
 The Red Queen shook her head, “You may call it ‘nonsense’ if you like,” she said, “but _I’ve_ heard nonsense, compared with which that would be as sensible as a dictionary!”
+
+![Alice and the Red Queen — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_&_Red_Queen.jpg?width=700)
+
+*Alice and the Red Queen — John Tenniel, 1871 (Wikimedia Commons)*
 
 Alice curtseyed again, as she was afraid from the Queen’s tone that she was a _little_ offended: and they walked on in silence till they got to the top of the little hill.
 

@@ -53,6 +53,10 @@ Here something began squeaking on the table behind Alice, and made her turn her 
 
 “It is the voice of my child!” the White Queen cried out as she rushed past the King, so violently that she knocked him over among the cinders. “My precious Lily! My imperial kitten!” and she began scrambling wildly up the side of the fender.
 
+![Alice goes through the looking-glass — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_through_the_looking_glass.jpg?width=700)
+
+*Alice goes through the looking-glass — John Tenniel, 1871 (Wikimedia Commons)*
+
 “Imperial fiddlestick!” said the King, rubbing his nose, which had been hurt by the fall. He had a right to be a _little_ annoyed with the Queen, for he was covered with ashes from head to foot.
 
 Alice was very anxious to be of use, and, as the poor little Lily was nearly screaming herself into a fit, she hastily picked up the Queen and set her on the table by the side of her noisy little daughter.
@@ -86,6 +90,10 @@ Alice looked on with great interest as the King took an enormous memorandum-book
 The poor King looked puzzled and unhappy, and struggled with the pencil for some time without saying anything; but Alice was too strong for him, and at last he panted out, “My dear! I really _must_ get a thinner pencil. I can’t manage this one a bit; it writes all manner of things that I don’t intend—”
 
 “What manner of things?” said the Queen, looking over the book (in which Alice had put “_The White Knight is sliding down the poker. He balances very badly_”) “That’s not a memorandum of _your_ feelings!”
+
+![The Jabberwock — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Jabberwocky_creatures.jpg?width=700)
+
+*The Jabberwock — John Tenniel, 1871 (Wikimedia Commons)*
 
 There was a book lying near Alice on the table, and while she sat watching the White King (for she was still a little anxious about him, and had the ink all ready to throw over him, in case he fainted again), she turned over the leaves, to find some part that she could read, “—for it’s all in some language I don’t know,” she said to herself.
 

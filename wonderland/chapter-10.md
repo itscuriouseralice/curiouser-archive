@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER X. The Lobster Quadrille
 
+[← Chapter 9](chapter-09.md) · [All chapters](README.md) · [Chapter 11 →](chapter-11.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-10.html)
+
 The Mock Turtle sighed deeply, and drew the back of one flapper across his eyes. He looked at Alice, and tried to speak, but for a minute or two sobs choked his voice. “Same as if he had a bone in his throat,” said the Gryphon: and it set to work shaking him and punching him in the back. At last the Mock Turtle recovered his voice, and, with tears running down his cheeks, he went on again:—
 
 “You may not have lived much under the sea—” (“I haven’t,” said Alice)—“and perhaps you were never even introduced to a lobster—” (Alice began to say “I once tasted—” but checked herself hastily, and said “No, never”) “—so you can have no idea what a delightful thing a Lobster Quadrille is!”
@@ -95,6 +97,10 @@ Will you, won’t you, will you, won’t you, won’t you join the dance?”
 
 “Oh, as to the whiting,” said the Mock Turtle, “they—you’ve seen them, of course?”
 
+![Lobster Quadrille — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_35.png?width=700)
+
+*Lobster Quadrille — John Tenniel, 1865*
+
 “Yes,” said Alice, “I’ve often seen them at dinn—” she checked herself hastily.
 
 “I don’t know where Dinn may be,” said the Mock Turtle, “but if you’ve seen them so often, of course you know what they’re like.”
@@ -178,6 +184,10 @@ His voice has a timid and tremulous sound.]
 Alice said nothing; she had sat down with her face in her hands, wondering if anything would *ever* happen in a natural way again.
 
 “I should like to have it explained,” said the Mock Turtle.
+
+![Lobster preening — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_36.png?width=700)
+
+*Lobster preening — John Tenniel, 1865*
 
 “She can’t explain it,” said the Gryphon hastily. “Go on with the next verse.”
 

@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER IX. The Mock Turtle’s Story
 
+[← Chapter 8](chapter-08.md) · [All chapters](README.md) · [Chapter 10 →](chapter-10.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-09.html)
+
 “You can’t think how glad I am to see you again, you dear old thing!” said the Duchess, as she tucked her arm affectionately into Alice’s, and they walked off together.
 
 Alice was very glad to find her in such a pleasant temper, and thought to herself that perhaps it was only the pepper that had made her so savage when they met in the kitchen.
@@ -71,6 +73,10 @@ But here, to Alice’s great surprise, the Duchess’s voice died away, even in 
 
 “A fine day, your Majesty!” the Duchess began in a low, weak voice.
 
+![Alice and Duchess — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_32.png?width=700)
+
+*Alice and Duchess — John Tenniel, 1865*
+
 “Now, I give you fair warning,” shouted the Queen, stamping on the ground as she spoke; “either you or your head must be off, and that in about half no time! Take your choice!”
 
 The Duchess took her choice, and was gone in a moment.
@@ -132,6 +138,10 @@ These words were followed by a very long silence, broken only by an occasional e
 “You did,” said the Mock Turtle.
 
 “Hold your tongue!” added the Gryphon, before Alice could speak again. The Mock Turtle went on.
+
+![Mock Turtle sings — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_34.png?width=700)
+
+*Mock Turtle sings — John Tenniel, 1865*
 
 “We had the best of educations—in fact, we went to school every day—”
 

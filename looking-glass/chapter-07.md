@@ -83,6 +83,10 @@ Alice was glad to see that it revived him a good deal. “There’s nothing like
 
 “Do you call _that_ a whisper?” cried the poor King, jumping up and shaking himself. “If you do such a thing again, I’ll have you buttered! It went through and through my head like an earthquake!”
 
+![The Lion and the Unicorn — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Lion_and_Unicorn.jpg?width=700)
+
+*The Lion and the Unicorn — John Tenniel, 1871 (Wikimedia Commons)*
+
 “It would have to be a very tiny earthquake!” thought Alice. “Who are at it again?” she ventured to ask.
 
 “Why the Lion and the Unicorn, of course,” said the King.
@@ -149,6 +153,10 @@ At this moment the Unicorn sauntered by them, with his hands in his pockets. “
 “This is a child!” Haigha replied eagerly, coming in front of Alice to introduce her, and spreading out both his hands towards her in an Anglo-Saxon attitude. “We only found it to-day. It’s as large as life, and twice as natural!”
 
 “I always thought they were fabulous monsters!” said the Unicorn. “Is it alive?”
+
+![Heaps of men — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Heaps_of_men.jpg?width=700)
+
+*Heaps of men — John Tenniel, 1871 (Wikimedia Commons)*
 
 “It can talk,” said Haigha, solemnly.
 

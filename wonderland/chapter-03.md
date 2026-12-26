@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER III. A Caucus-Race and a Long Tale
 
+[← Chapter 2](chapter-02.md) · [All chapters](README.md) · [Chapter 4 →](chapter-04.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-03.html)
+
 They were indeed a queer-looking party that assembled on the bank—the birds with draggled feathers, the animals with their fur clinging close to them, and all dripping wet, cross, and uncomfortable.
 
 The first question of course was, how to get dry again: they had a consultation about this, and after a few minutes it seemed quite natural to Alice to find herself talking familiarly with them, as if she had known them all her life. Indeed, she had quite a long argument with the Lory, who at last turned sulky, and would only say, “I am older than you, and must know better;” and this Alice would not allow without knowing how old it was, and, as the Lory positively refused to tell its age, there was no more to be said.
@@ -41,6 +43,10 @@ The Mouse did not notice this question, but hurriedly went on, “‘—found it
 
 “What I was going to say,” said the Dodo in an offended tone, “was, that the best thing to get us dry would be a Caucus-race.”
 
+![Dodo gives a thimble — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_09.png?width=700)
+
+*Dodo gives a thimble — John Tenniel, 1865*
+
 “What *is* a Caucus-race?” said Alice; not that she wanted much to know, but the Dodo had paused as if it thought that *somebody* ought to speak, and no one else seemed inclined to say anything.
 
 “Why,” said the Dodo, “the best way to explain it is to do it.” (And, as you might like to try the thing yourself, some winter day, I will tell you how the Dodo managed it.)
@@ -72,6 +78,10 @@ The next thing was to eat the comfits: this caused some noise and confusion, as 
 “You promised to tell me your history, you know,” said Alice, “and why it is you hate—C and D,” she added in a whisper, half afraid that it would be offended again.
 
 “Mine is a long and a sad tale!” said the Mouse, turning to Alice, and sighing.
+
+![Mouse tells his tale — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_10.png?width=700)
+
+*Mouse tells his tale — John Tenniel, 1865*
 
 “It *is* a long tail, certainly,” said Alice, looking down with wonder at the Mouse’s tail; “but why do you call it sad?” And she kept on puzzling about it while the Mouse was speaking, so that her idea of the tale was something like this:—
 

@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER XII. Alice’s Evidence
 
+[← Chapter 11](chapter-11.md) · [All chapters](README.md) · [Through the Looking-Glass →](../looking-glass/chapter-01.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-12.html)
+
 “Here!” cried Alice, quite forgetting in the flurry of the moment how large she had grown in the last few minutes, and she jumped up in such a hurry that she tipped over the jury-box with the edge of her skirt, upsetting all the jurymen on to the heads of the crowd below, and there they lay sprawling about, reminding her very much of a globe of goldfish she had accidentally upset the week before.
 
 “Oh, I *beg* your pardon!” she exclaimed in a tone of great dismay, and began picking them up again as quickly as she could, for the accident of the goldfish kept running in her head, and she had a vague sort of idea that they must be collected at once and put back into the jury-box, or they would die.
@@ -54,6 +56,10 @@ Everybody looked at Alice.
 The King turned pale, and shut his note-book hastily. “Consider your verdict,” he said to the jury, in a low, trembling voice.
 
 “There’s more evidence to come yet, please your Majesty,” said the White Rabbit, jumping up in a great hurry; “this paper has just been picked up.”
+
+![Alice upsets jury box — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_40.png?width=700)
+
+*Alice upsets jury box — John Tenniel, 1865*
 
 “What’s in it?” said the Queen.
 
@@ -101,6 +107,10 @@ He sent them word I had not gone
 
                 (We know it to be true):
 
+![King ponders — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_41.png?width=700)
+
+*King ponders — John Tenniel, 1865*
+
 If she should push the matter on,
 
                 What would become of you?
@@ -144,6 +154,10 @@ A secret, kept from all the rest,
 The jury all wrote down on their slates, “*She* doesn’t believe there’s an atom of meaning in it,” but none of them attempted to explain the paper.
 
 “If there’s no meaning in it,” said the King, “that saves a world of trouble, you know, as we needn’t try to find any. And yet I don’t know,” he went on, spreading out the verses on his knee, and looking at them with one eye; “I seem to see some meaning in them, after all. “—*said I could not swim*—” you can’t swim, can you?” he added, turning to the Knave.
+
+![You're nothing but a pack of cards — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_42.png?width=700)
+
+*You're nothing but a pack of cards — John Tenniel, 1865*
 
 The Knave shook his head sadly. “Do I look like it?” he said. (Which he certainly did *not*, being made entirely of cardboard.)
 

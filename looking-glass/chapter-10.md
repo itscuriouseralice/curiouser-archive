@@ -21,6 +21,10 @@ She took her off the table as she spoke, and shook her backwards and forwards wi
 
 The Red Queen made no resistance whatever; only her face grew very small, and her eyes got large and green: and still, as Alice went on shaking her, she kept on growing shorter—and fatter—and softer—and rounder—and—
 
+![Alice and the kitten — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_and_kitten.jpg?width=700)
+
+*Alice and the kitten — John Tenniel, 1871 (Wikimedia Commons)*
+
 ---
 
 [← Chapter 9](chapter-09.md) · [All chapters](README.md) · [Chapter 11 →](chapter-11.md)

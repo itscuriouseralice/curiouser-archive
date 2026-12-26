@@ -137,6 +137,10 @@ Their shoes were clean and neat—
 And this was odd, because, you know,  
 They hadn’t any feet.
 
+![Tweedledum and Tweedledee — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Tweedledum.jpg?width=700)
+
+*Tweedledum and Tweedledee — John Tenniel, 1871 (Wikimedia Commons)*
+
 Four other Oysters followed them,  
 And yet another four;  
 And thick and fast they came at last,  
@@ -258,6 +262,10 @@ He shouted this so loud that Alice couldn’t help saying, “Hush! You’ll be 
 “I hope you don’t suppose those are real tears?” Tweedledum interrupted in a tone of great contempt.
 
 “I know they’re talking nonsense,” Alice thought to herself: “and it’s foolish to cry about it.” So she brushed away her tears, and went on as cheerfully as she could. “At any rate I’d better be getting out of the wood, for really it’s coming on very dark. Do you think it’s going to rain?”
+
+![The Walrus and the Carpenter — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Walrus_and_Carpenter.jpg?width=700)
+
+*The Walrus and the Carpenter — John Tenniel, 1871 (Wikimedia Commons)*
 
 Tweedledum spread a large umbrella over himself and his brother, and looked up into it. “No, I don’t think it is,” he said: “at least—not under _here_. Nohow.”
 

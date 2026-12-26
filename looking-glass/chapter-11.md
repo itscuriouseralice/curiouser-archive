@@ -19,6 +19,10 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 —and it really _was_ a kitten, after all.
 
+![The white kitten — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_White_Kitten.jpg?width=700)
+
+*The white kitten — John Tenniel, 1871 (Wikimedia Commons)*
+
 ---
 
 [← Chapter 10](chapter-10.md) · [All chapters](README.md) · [Chapter 12 →](chapter-12.md)

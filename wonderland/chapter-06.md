@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER VI. Pig and Pepper
 
+[← Chapter 5](chapter-05.md) · [All chapters](README.md) · [Chapter 7 →](chapter-07.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-06.html)
+
 For a minute or two she stood looking at the house, and wondering what to do next, when suddenly a footman in livery came running out of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face only, she would have called him a fish)—and rapped loudly at the door with his knuckles. It was opened by another footman in livery, with a round face, and large eyes like a frog; and both footmen, Alice noticed, had powdered hair that curled all over their heads. She felt very curious to know what it was all about, and crept a little way out of the wood to listen.
 
 The Fish-Footman began by producing from under his arm a great letter, nearly as large as himself, and this he handed over to the other, saying, in a solemn tone, “For the Duchess. An invitation from the Queen to play croquet.” The Frog-Footman repeated, in the same solemn tone, only changing the order of the words a little, “From the Queen. An invitation for the Duchess to play croquet.”
@@ -38,6 +40,10 @@ At this moment the door of the house opened, and a large plate came skimming out
 It was, no doubt: only Alice did not like to be told so. “It’s really dreadful,” she muttered to herself, “the way all the creatures argue. It’s enough to drive one crazy!”
 
 The Footman seemed to think this a good opportunity for repeating his remark, with variations. “I shall sit here,” he said, “on and off, for days and days.”
+
+![Fish and Frog footmen — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_20.png?width=700)
+
+*Fish and Frog footmen — John Tenniel, 1865*
 
 “But what am *I* to do?” said Alice.
 
@@ -69,6 +75,10 @@ Alice did not at all like the tone of this remark, and thought it would be as we
 
 “Oh, *please* mind what you’re doing!” cried Alice, jumping up and down in an agony of terror. “Oh, there goes his *precious* nose!” as an unusually large saucepan flew close by it, and very nearly carried it off.
 
+![Duchess's kitchen — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_21.png?width=700)
+
+*Duchess's kitchen — John Tenniel, 1865*
+
 “If everybody minded their own business,” the Duchess said in a hoarse growl, “the world would go round a deal faster than it does.”
 
 “Which would *not* be an advantage,” said Alice, who felt very glad to get an opportunity of showing off a little of her knowledge. “Just think of what work it would make with the day and night! You see the earth takes twenty-four hours to turn round on its axis—”
@@ -96,6 +106,10 @@ CHORUS.
 While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—
 
 “I speak severely to my boy,
+
+![Alice and the pig — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_22.png?width=700)
+
+*Alice and the pig — John Tenniel, 1865*
 
                 I beat him when he sneezes;
 
@@ -127,6 +141,10 @@ The Cat only grinned when it saw Alice. It looked good-natured, she thought: sti
 
 “That depends a good deal on where you want to get to,” said the Cat.
 
+![Cheshire Cat — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_23.png?width=700)
+
+*Cheshire Cat — John Tenniel, 1865*
+
 “I don’t much care where—” said Alice.
 
 “Then it doesn’t matter which way you go,” said the Cat.
@@ -154,6 +172,10 @@ Alice didn’t think that proved it at all; however, she went on “And how do y
 “I suppose so,” said Alice.
 
 “Well, then,” the Cat went on, “you see, a dog growls when it’s angry, and wags its tail when it’s pleased. Now *I* growl when I’m pleased, and wag my tail when I’m angry. Therefore I’m mad.”
+
+![Grin remains — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_24.png?width=700)
+
+*Grin remains — John Tenniel, 1865*
 
 “*I* call it purring, not growling,” said Alice.
 

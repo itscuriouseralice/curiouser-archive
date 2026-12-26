@@ -95,6 +95,10 @@ This took a very long time to manage, though Alice held the bag open very carefu
 
 “I should like to hear it, very much.”
 
+![The White Knight — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/White_knight1.jpg?width=700)
+
+*The White Knight — John Tenniel, 1871 (Wikimedia Commons)*
+
 “First you take an upright stick,” said the Knight. “Then you make your hair creep up it, like a fruit-tree. Now the reason hair falls off is because it hangs _down_—things never fall _upwards_, you know. It’s a plan of my own invention. You may try it if you like.”
 
 It didn’t sound a comfortable plan, Alice thought, and for a few minutes she walked on in silence, puzzling over the idea, and every now and then stopping to help the poor Knight, who certainly was _not_ a good rider.
@@ -170,6 +174,10 @@ The Knight looked surprised at the question. “What does it matter where my bod
 “Well, not the _next_ day,” the Knight repeated as before: “not the next _day_. In fact,” he went on, holding his head down, and his voice getting lower and lower, “I don’t believe that pudding ever _was_ cooked! In fact, I don’t believe that pudding ever _will_ be cooked! And yet it was a very clever pudding to invent.”
 
 “What did you mean it to be made of?” Alice asked, hoping to cheer him up, for the poor Knight seemed quite low-spirited about it.
+
+![Alice and the White Knight — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_and_knight2.jpg?width=700)
+
+*Alice and the White Knight — John Tenniel, 1871 (Wikimedia Commons)*
 
 “It began with blotting paper,” the Knight answered with a groan.
 

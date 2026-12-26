@@ -75,6 +75,10 @@ The little voice sighed deeply: it was _very_ unhappy, evidently, and Alice woul
 
 “What, then you don’t—” the little voice began, when it was drowned by a shrill scream from the engine, and everybody jumped up in alarm, Alice among the rest.
 
+![Alice and the Fawn — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_fawn.jpg?width=700)
+
+*Alice and the Fawn — John Tenniel, 1871 (Wikimedia Commons)*
+
 The Horse, who had put his head out of the window, quietly drew it in and said, “It’s only a brook we have to jump over.” Everybody seemed satisfied with this, though Alice felt a little nervous at the idea of trains jumping at all. “However, it’ll take us into the Fourth Square, that’s some comfort!” she said to herself. In another moment she felt the carriage rise straight up into the air, and in her fright she caught at the thing nearest to her hand, which happened to be the Goat’s beard.
 
 *      *      *      *      *      *      *
@@ -130,6 +134,10 @@ Alice looked up at the Rocking-horse-fly with great interest, and made up her mi
 “And what does _it_ live on?”
 
 “Weak tea with cream in it.”
+
+![The Bread-and-butterfly — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Bread_and_butterfly.jpg?width=700)
+
+*The Bread-and-butterfly — John Tenniel, 1871 (Wikimedia Commons)*
 
 A new difficulty came into Alice’s head. “Supposing it couldn’t find any?” she suggested.
 

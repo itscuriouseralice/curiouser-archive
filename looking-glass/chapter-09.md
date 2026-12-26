@@ -113,6 +113,10 @@ Here the Red Queen began again. “Can you answer useful questions?” she said.
 
 “Fan her head!” the Red Queen anxiously interrupted. “She’ll be feverish after so much thinking.” So they set to work and fanned her with bunches of leaves, till she had to beg them to leave off, it blew her hair about so.
 
+![Queen Alice — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_crown.jpg?width=700)
+
+*Queen Alice — John Tenniel, 1871 (Wikimedia Commons)*
+
 “She’s all right again now,” said the Red Queen. “Do you know Languages? What’s the French for fiddle-de-dee?”
 
 “Fiddle-de-dee’s not English,” Alice replied gravely.
@@ -211,6 +215,10 @@ The Frog looked at the door with his large dull eyes for a minute: then he went 
 “To answer the door?” he said. “What’s it been asking of?” He was so hoarse that Alice could scarcely hear him.
 
 “I don’t know what you mean,” she said.
+
+![The leg of mutton — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Leg_of_mutton.jpg?width=700)
+
+*The leg of mutton — John Tenniel, 1871 (Wikimedia Commons)*
 
 “I talks English, doesn’t I?” the Frog went on. “Or are you deaf? What did it ask you?”
 

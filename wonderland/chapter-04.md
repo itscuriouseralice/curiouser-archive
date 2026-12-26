@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER IV. The Rabbit Sends in a Little Bill
 
+[← Chapter 3](chapter-03.md) · [All chapters](README.md) · [Chapter 5 →](chapter-05.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-04.html)
+
 It was the White Rabbit, trotting slowly back again, and looking anxiously about as it went, as if it had lost something; and she heard it muttering to itself “The Duchess! The Duchess! Oh my dear paws! Oh my fur and whiskers! She’ll get me executed, as sure as ferrets are ferrets! Where *can* I have dropped them, I wonder?” Alice guessed in a moment that it was looking for the fan and the pair of white kid gloves, and she very good-naturedly began hunting about for them, but they were nowhere to be seen—everything seemed to have changed since her swim in the pool, and the great hall, with the glass table and the little door, had vanished completely.
 
 Very soon the Rabbit noticed Alice, as she went hunting about, and called out to her in an angry tone, “Why, Mary Ann, what *are* you doing out here? Run home this moment, and fetch me a pair of gloves and a fan! Quick, now!” And Alice was so much frightened that she ran off at once in the direction it pointed to, without trying to explain the mistake it had made.
@@ -27,6 +29,10 @@ Luckily for Alice, the little magic bottle had now had its full effect, and she 
 
 “It was much pleasanter at home,” thought poor Alice, “when one wasn’t always growing larger and smaller, and being ordered about by mice and rabbits. I almost wish I hadn’t gone down that rabbit-hole—and yet—and yet—it’s rather curious, you know, this sort of life! I do wonder what *can* have happened to me! When I used to read fairy-tales, I fancied that kind of thing never happened, and now here I am in the middle of one! There ought to be a book written about me, that there ought! And when I grow up, I’ll write one—but I’m grown up now,” she added in a sorrowful tone; “at least there’s no room to grow up any more *here*.”
 
+![Alice stuck in Rabbit's house — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_11.png?width=700)
+
+*Alice stuck in Rabbit's house — John Tenniel, 1865*
+
 “But then,” thought Alice, “shall I *never* get any older than I am now? That’ll be a comfort, one way—never to be an old woman—but then—always to have lessons to learn! Oh, I shouldn’t like *that!*”
 
 “Oh, you foolish Alice!” she answered herself. “How can you learn lessons in here? Why, there’s hardly room for *you*, and no room at all for any lesson-books!”
@@ -42,6 +48,10 @@ Presently the Rabbit came up to the door, and tried to open it; but, as the door
 Next came an angry voice—the Rabbit’s—“Pat! Pat! Where are you?” And then a voice she had never heard before, “Sure then I’m here! Digging for apples, yer honour!”
 
 “Digging for apples, indeed!” said the Rabbit angrily. “Here! Come and help me out of *this!*” (Sounds of more broken glass.)
+
+![Giant hand — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_12.png?width=700)
+
+*Giant hand — John Tenniel, 1865*
 
 “Now tell me, Pat, what’s that in the window?”
 
@@ -61,6 +71,10 @@ She waited for some time without hearing anything more: at last came a rumbling 
 
 She drew her foot as far down the chimney as she could, and waited till she heard a little animal (she couldn’t guess of what sort it was) scratching and scrambling about in the chimney close above her: then, saying to herself “This is Bill,” she gave one sharp kick, and waited to see what would happen next.
 
+![Rabbit and the hand — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_13.png?width=700)
+
+*Rabbit and the hand — John Tenniel, 1865*
+
 The first thing she heard was a general chorus of “There goes Bill!” then the Rabbit’s voice along—“Catch him, you by the hedge!” then silence, and then another confusion of voices—“Hold up his head—Brandy now—Don’t choke him—How was it, old fellow? What happened to you? Tell us all about it!”
 
 Last came a little feeble, squeaking voice, (“That’s Bill,” thought Alice,) “Well, I hardly know—No more, thank ye; I’m better now—but I’m a deal too flustered to tell you—all I know is, something comes at me like a Jack-in-the-box, and up I goes like a sky-rocket!”
@@ -76,6 +90,10 @@ There was a dead silence instantly, and Alice thought to herself, “I wonder wh
 Alice noticed with some surprise that the pebbles were all turning into little cakes as they lay on the floor, and a bright idea came into her head. “If I eat one of these cakes,” she thought, “it’s sure to make *some* change in my size; and as it can’t possibly make me larger, it must make me smaller, I suppose.”
 
 So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was in the middle, being held up by two guinea-pigs, who were giving it something out of a bottle. They all made a rush at Alice the moment she appeared; but she ran off as hard as she could, and soon found herself safe in a thick wood.
+
+![Dog and tiny Alice — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_14.png?width=700)
+
+*Dog and tiny Alice — John Tenniel, 1865*
 
 “The first thing I’ve got to do,” said Alice to herself, as she wandered about in the wood, “is to grow to my right size again; and the second thing is to find my way into that lovely garden. I think that will be the best plan.”
 

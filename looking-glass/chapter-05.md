@@ -91,6 +91,10 @@ Her screams were so exactly like the whistle of a steam-engine, that Alice had t
 
 “What _is_ the matter?” she said, as soon as there was a chance of making herself heard. “Have you pricked your finger?”
 
+![Alice and the White Queen — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_and_white_queen.jpg?width=700)
+
+*Alice and the White Queen — John Tenniel, 1871 (Wikimedia Commons)*
+
 “I haven’t pricked it _yet_,” the Queen said, “but I soon shall—oh, oh, oh!”
 
 “When do you expect to do it?” Alice asked, feeling very much inclined to laugh.
@@ -162,6 +166,10 @@ But even this plan failed: the “thing” went through the ceiling as quietly a
 “How _can_ she knit with so many?” the puzzled child thought to herself. “She gets more and more like a porcupine every minute!”
 
 “Can you row?” the Sheep asked, handing her a pair of knitting-needles as she spoke.
+
+![Alice rows the Sheep — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/John_Tenniel_Alice_Rows_the_Sheep.jpeg?width=700)
+
+*Alice rows the Sheep — John Tenniel, 1871 (Wikimedia Commons)*
 
 “Yes, a little—but not on land—and not with needles—” Alice was beginning to say, when suddenly the needles turned into oars in her hands, and she found they were in a little boat, gliding along between banks: so there was nothing for it but to do her best.
 

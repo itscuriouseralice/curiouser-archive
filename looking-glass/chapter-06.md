@@ -114,6 +114,10 @@ Evidently Humpty Dumpty was very angry, though he said nothing for a minute or t
 
 “A present given when it isn’t your birthday, of course.”
 
+![Alice and Humpty Dumpty — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_Humpty_Dumpty.jpg?width=700)
+
+*Alice and Humpty Dumpty — John Tenniel, 1871 (Wikimedia Commons)*
+
 Alice considered a little. “I like birthday presents best,” she said at last.
 
 “You don’t know what you’re talking about!” cried Humpty Dumpty. “How many days are there in a year?”
@@ -214,6 +218,10 @@ And the mome raths outgrabe.
 “Exactly so. Well, then, ‘_mimsy_’ is ‘flimsy and miserable’ (there’s another portmanteau for you). And a ‘_borogove_’ is a thin shabby-looking bird with its feathers sticking out all round—something like a live mop.”
 
 “And then ‘_mome raths_’?” said Alice. “I’m afraid I’m giving you a great deal of trouble.”
+
+![Humpty Dumpty — John Tenniel, 1871](https://commons.wikimedia.org/wiki/Special:FilePath/Humpty_Dumpty_Tenniel.jpg?width=700)
+
+*Humpty Dumpty — John Tenniel, 1871 (Wikimedia Commons)*
 
 “Well, a ‘_rath_’ is a sort of green pig: but ‘_mome_’ I’m not certain about. I think it’s short for ‘from home’—meaning that they’d lost their way, you know.”
 

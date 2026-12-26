@@ -9,6 +9,8 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # CHAPTER XI. Who Stole the Tarts?
 
+[← Chapter 10](chapter-10.md) · [All chapters](README.md) · [Chapter 12 →](chapter-12.md) · [Illustrated web edition](https://curiouseralice.com/read/wonderland/chapter-11.html)
+
 The King and Queen of Hearts were seated on their throne when they arrived, with a great crowd assembled about them—all sorts of little birds and beasts, as well as the whole pack of cards: the Knave was standing before them, in chains, with a soldier on each side to guard him; and near the King was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the other. In the very middle of the court was a table, with a large dish of tarts upon it: they looked so good, that it made Alice quite hungry to look at them—“I wish they’d get the trial done,” she thought, “and hand round the refreshments!” But there seemed to be no chance of this, so she began looking at everything about her, to pass away the time.
 
 Alice had never been in a court of justice before, but she had read about them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.”
@@ -49,6 +51,10 @@ The first witness was the Hatter. He came in with a teacup in one hand and a pie
 
 “You ought to have finished,” said the King. “When did you begin?”
 
+![Rabbit as herald — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_37.png?width=700)
+
+*Rabbit as herald — John Tenniel, 1865*
+
 The Hatter looked at the March Hare, who had followed him into the court, arm-in-arm with the Dormouse. “Fourteenth of March, I *think* it was,” he said.
 
 “Fifteenth,” said the March Hare.
@@ -87,6 +93,10 @@ All this time the Queen had never left off staring at the Hatter, and, just as t
 
 “Give your evidence,” the King repeated angrily, “or I’ll have you executed, whether you’re nervous or not.”
 
+![Hatter gives evidence — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_38.png?width=700)
+
+*Hatter gives evidence — John Tenniel, 1865*
+
 “I’m a poor man, your Majesty,” the Hatter began, in a trembling voice, “—and I hadn’t begun my tea—not above a week or so—and what with the bread-and-butter getting so thin—and the twinkling of the tea—”
 
 “The twinkling of the *what?*” said the King.
@@ -124,6 +134,10 @@ Here one of the guinea-pigs cheered, and was immediately suppressed by the offic
 “I’m glad I’ve seen that done,” thought Alice. “I’ve so often read in the newspapers, at the end of trials, “There was some attempt at applause, which was immediately suppressed by the officers of the court,” and I never understood what it meant till now.”
 
 “If that’s all you know about it, you may stand down,” continued the King.
+
+![Hatter runs away — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_39.png?width=700)
+
+*Hatter runs away — John Tenniel, 1865*
 
 “I can’t go no lower,” said the Hatter: “I’m on the floor, as it is.”
 
