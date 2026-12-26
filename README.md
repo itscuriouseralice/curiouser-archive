@@ -10,8 +10,8 @@ https://curiouseralice.com · @itscuriouseralice
 
 ## Contents
 - **[Read both books](docs/reading/README.md)** — chapter-by-chapter reading edition
-- `book/` — **Wonderland full text**: [index](book/README.md), [full text](book/full-text.md), 12 chapters
-- `book2/` — **Looking-Glass full text**: [index](book2/README.md), [full text](book2/full-text.md), 12 chapters
+- `wonderland/` — **Wonderland full text**: [index](wonderland/README.md), [full text](wonderland/full-text.md), 12 chapters
+- `looking-glass/` — **Looking-Glass full text**: [index](looking-glass/README.md), [full text](looking-glass/full-text.md), 12 chapters
 - `docs/chapters.md` — 12-chapter index, summaries, quotes
 - `docs/quotes.md` — famous quotes
 - `docs/tenniel-42.md` — the 42 illustrations list

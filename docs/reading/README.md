@@ -15,20 +15,20 @@ after 161 years.
 
 | Ch. | Title |
 |---|---|
-| 1 | [Down the Rabbit-Hole](../../book/chapter-01.md) |
-| 2 | [The Pool of Tears](../../book/chapter-02.md) |
-| 3 | [A Caucus-Race and a Long Tale](../../book/chapter-03.md) |
-| 4 | [The Rabbit Sends in a Little Bill](../../book/chapter-04.md) |
-| 5 | [Advice from a Caterpillar](../../book/chapter-05.md) |
-| 6 | [Pig and Pepper](../../book/chapter-06.md) |
-| 7 | [A Mad Tea-Party](../../book/chapter-07.md) |
-| 8 | [The Queen’s Croquet-Ground](../../book/chapter-08.md) |
-| 9 | [The Mock Turtle’s Story](../../book/chapter-09.md) |
-| 10 | [The Lobster Quadrille](../../book/chapter-10.md) |
-| 11 | [Who Stole the Tarts?](../../book/chapter-11.md) |
-| 12 | [Alice’s Evidence](../../book/chapter-12.md) |
+| 1 | [Down the Rabbit-Hole](../../wonderland/chapter-01.md) |
+| 2 | [The Pool of Tears](../../wonderland/chapter-02.md) |
+| 3 | [A Caucus-Race and a Long Tale](../../wonderland/chapter-03.md) |
+| 4 | [The Rabbit Sends in a Little Bill](../../wonderland/chapter-04.md) |
+| 5 | [Advice from a Caterpillar](../../wonderland/chapter-05.md) |
+| 6 | [Pig and Pepper](../../wonderland/chapter-06.md) |
+| 7 | [A Mad Tea-Party](../../wonderland/chapter-07.md) |
+| 8 | [The Queen’s Croquet-Ground](../../wonderland/chapter-08.md) |
+| 9 | [The Mock Turtle’s Story](../../wonderland/chapter-09.md) |
+| 10 | [The Lobster Quadrille](../../wonderland/chapter-10.md) |
+| 11 | [Who Stole the Tarts?](../../wonderland/chapter-11.md) |
+| 12 | [Alice’s Evidence](../../wonderland/chapter-12.md) |
 
-[Full text](../../book/full-text.md) · [The 42 Tenniel illustrations](../tenniel-42.md)
+[Full text](../../wonderland/full-text.md) · [The 42 Tenniel illustrations](../tenniel-42.md)
 
 ## Book Two — Through the Looking-Glass (1871)
 
@@ -36,20 +36,20 @@ Chess, mirror-logic, Humpty Dumpty, and the question of who dreamed it all.
 
 | Ch. | Title |
 |---|---|
-| 1 | [Looking-Glass House](../../book2/chapter-01.md) |
-| 2 | [The Garden of Live Flowers](../../book2/chapter-02.md) |
-| 3 | [Looking-Glass Insects](../../book2/chapter-03.md) |
-| 4 | [Tweedledum and Tweedledee](../../book2/chapter-04.md) |
-| 5 | [Wool and Water](../../book2/chapter-05.md) |
-| 6 | [Humpty Dumpty](../../book2/chapter-06.md) |
-| 7 | [The Lion and the Unicorn](../../book2/chapter-07.md) |
-| 8 | [“It’s My Own Invention”](../../book2/chapter-08.md) |
-| 9 | [Queen Alice](../../book2/chapter-09.md) |
-| 10 | [Shaking](../../book2/chapter-10.md) |
-| 11 | [Waking](../../book2/chapter-11.md) |
-| 12 | [Which Dreamed It?](../../book2/chapter-12.md) |
+| 1 | [Looking-Glass House](../../looking-glass/chapter-01.md) |
+| 2 | [The Garden of Live Flowers](../../looking-glass/chapter-02.md) |
+| 3 | [Looking-Glass Insects](../../looking-glass/chapter-03.md) |
+| 4 | [Tweedledum and Tweedledee](../../looking-glass/chapter-04.md) |
+| 5 | [Wool and Water](../../looking-glass/chapter-05.md) |
+| 6 | [Humpty Dumpty](../../looking-glass/chapter-06.md) |
+| 7 | [The Lion and the Unicorn](../../looking-glass/chapter-07.md) |
+| 8 | [“It’s My Own Invention”](../../looking-glass/chapter-08.md) |
+| 9 | [Queen Alice](../../looking-glass/chapter-09.md) |
+| 10 | [Shaking](../../looking-glass/chapter-10.md) |
+| 11 | [Waking](../../looking-glass/chapter-11.md) |
+| 12 | [Which Dreamed It?](../../looking-glass/chapter-12.md) |
 
-[Full text](../../book2/full-text.md) · [Scanned first editions & sources](../sources.md)
+[Full text](../../looking-glass/full-text.md) · [Scanned first editions & sources](../sources.md)
 
 ## How to read
 

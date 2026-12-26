@@ -29,7 +29,7 @@ Machine-readable version: [`data/sources.json`](../data/sources.json).
 
 - Holder: Project Gutenberg · Date: 1865 (ebook 2008) · Type: text
 - URL: https://www.gutenberg.org/ebooks/11
-- Notes: Millennium Fulcrum text used for this archive's book/ chapters; credits Arthur DiBianca and David Widger.
+- Notes: Millennium Fulcrum text used for this archive's wonderland/ chapters; credits Arthur DiBianca and David Widger.
 - Rights: Project Gutenberg: Public domain in the USA. Carroll d.1898.
 
 ## Alice's Adventures Under Ground — British Library Add MS 46700 catalogue
