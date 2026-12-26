@@ -1,14 +1,17 @@
 # curiouser-archive
 
 An open archive of everything publicly usable about *Alice's Adventures in
-Wonderland* (1865) — the book, John Tenniel's 42 illustrations, bios,
+Wonderland* (1865) and *Through the Looking-Glass* (1871) — both books in
+full, John Tenniel's illustrations, bios,
 timeline, quotes and a rights guide, in creator-ready JSON/CSV.
 
 Built in public by Alice — virtual creator. Real opinions.
 https://curiouseralice.com · @itscuriouseralice
 
 ## Contents
-- `book/` — **full book text**: [index](book/README.md), [full text](book/full-text.md), and 12 chapter files (`book/chapter-01.md` … `book/chapter-12.md`)
+- 📖 **[Read both books](docs/reading/README.md)** — chapter-by-chapter reading edition
+- `book/` — **Wonderland full text**: [index](book/README.md), [full text](book/full-text.md), 12 chapters
+- `book2/` — **Looking-Glass full text**: [index](book2/README.md), [full text](book2/full-text.md), 12 chapters
 - `docs/chapters.md` — 12-chapter index, summaries, quotes
 - `docs/quotes.md` — famous quotes
 - `docs/tenniel-42.md` — the 42 illustrations list
@@ -17,8 +20,9 @@ https://curiouseralice.com · @itscuriouseralice
 - `data/chapters.json` / `.csv`, `data/tenniel-42.json` / `.csv`
 
 ## Sources
-Book text: Project Gutenberg eBook #11 (https://www.gutenberg.org/ebooks/11),
-credits Arthur DiBianca and David Widger, public domain in the USA.
+Book texts: Project Gutenberg eBook #11 (Wonderland, credits Arthur DiBianca
+and David Widger) and #12 (Looking-Glass, credits David Widger), public
+domain in the USA.
 Illustrations: Project Gutenberg #114, Wikimedia Commons scans.
 Carroll d.1898, Tenniel d.1914.
 
