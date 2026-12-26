@@ -11,9 +11,9 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # Chapter 7: The Lion and the Unicorn
 
-> “The time has come,” the Walrus said, “to talk of many things.”
+> “I only wish I had such eyes,” the King remarked in a fretful tone. “To be able to see Nobody!”
 
-*About 13 min read · 2,588 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 13 min read · 2,588 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 
@@ -91,7 +91,10 @@ Alice was glad to see that it revived him a good deal. “There’s nothing like
 
 “Yes, to be sure,” said the King: “and the best of the joke is, that it’s _my_ crown all the while! Let’s run and see them.” And they trotted off, Alice repeating to herself, as she ran, the words of the old song:—
 
-“The Lion and the Unicorn were fighting for the crown: The Lion beat the Unicorn all round the town. Some gave them white bread, some gave them brown; Some gave them plum-cake and drummed them out of town.”
+“The Lion and the Unicorn were fighting for the crown:  
+The Lion beat the Unicorn all round the town.  
+Some gave them white bread, some gave them brown;  
+Some gave them plum-cake and drummed them out of town.”
 
 “Does—the one—that wins—get the crown?” she asked, as well as she could, for the run was putting her quite out of breath.
 

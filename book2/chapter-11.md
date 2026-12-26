@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > —and it really was a kitten, after all.
 
-*About 1 min read · 8 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 1 min read · 8 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

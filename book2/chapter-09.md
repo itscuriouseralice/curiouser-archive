@@ -11,9 +11,9 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 # Chapter 9: Queen Alice
 
-> “I can’t believe that!” said Alice. “Can’t you?” the Queen said in a pitying tone. “Try again: draw a long breath, and shut your eyes.”
+> “Always speak the truth — think before you speak — and write it down afterwards.”
 
-*About 20 min read · 4,045 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 20 min read · 4,045 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 
@@ -179,7 +179,10 @@ The White Queen gave a deep sigh, and laid her head on Alice’s shoulder. “I 
 
 “I must do it myself, then,” said the Red Queen, and she began:
 
-“Hush-a-by lady, in Alice’s lap! Till the feast’s ready, we’ve time for a nap: When the feast’s over, we’ll go to the ball— Red Queen, and White Queen, and Alice, and all!
+“Hush-a-by lady, in Alice’s lap!  
+Till the feast’s ready, we’ve time for a nap:  
+When the feast’s over, we’ll go to the ball—  
+Red Queen, and White Queen, and Alice, and all!
 
 “And now you know the words,” she added, as she put her head down on Alice’s other shoulder, “just sing it through to _me_. I’m getting sleepy, too.” In another moment both Queens were fast asleep, and snoring loud.
 
@@ -221,15 +224,24 @@ At this moment the door was flung open, and a shrill voice was heard singing:
 
 And hundreds of voices joined in the chorus:
 
-“Then fill up the glasses as quick as you can, And sprinkle the table with buttons and bran: Put cats in the coffee, and mice in the tea— And welcome Queen Alice with thirty-times-three!”
+“Then fill up the glasses as quick as you can,  
+And sprinkle the table with buttons and bran:  
+Put cats in the coffee, and mice in the tea—  
+And welcome Queen Alice with thirty-times-three!”
 
 Then followed a confused noise of cheering, and Alice thought to herself, “Thirty times three makes ninety. I wonder if any one’s counting?” In a minute there was silence again, and the same shrill voice sang another verse;
 
-“‘O Looking-Glass creatures,’ quoth Alice, ‘draw near! ’Tis an honour to see me, a favour to hear: ’Tis a privilege high to have dinner and tea Along with the Red Queen, the White Queen, and me!’”
+“‘O Looking-Glass creatures,’ quoth Alice, ‘draw near!  
+’Tis an honour to see me, a favour to hear:  
+’Tis a privilege high to have dinner and tea  
+Along with the Red Queen, the White Queen, and me!’”
 
 Then came the chorus again:—
 
-“Then fill up the glasses with treacle and ink, Or anything else that is pleasant to drink: Mix sand with the cider, and wool with the wine— And welcome Queen Alice with ninety-times-nine!”
+“Then fill up the glasses with treacle and ink,  
+Or anything else that is pleasant to drink:  
+Mix sand with the cider, and wool with the wine—  
+And welcome Queen Alice with ninety-times-nine!”
 
 “Ninety times nine!” Alice repeated in despair, “Oh, that’ll never be done! I’d better go in at once—” and there was a dead silence the moment she appeared.
 

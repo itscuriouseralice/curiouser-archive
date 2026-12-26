@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > Life, what is it but a dream?
 
-*About 3 min read · 689 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 3 min read · 689 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 
@@ -39,19 +39,33 @@ So Alice hunted among the chessmen on the table till she had found the Red Queen
 
 Which do _you_ think it was?
 
-A boat beneath a sunny sky, Lingering onward dreamily In an evening of July—
+A boat beneath a sunny sky,  
+Lingering onward dreamily  
+In an evening of July—
 
-Children three that nestle near, Eager eye and willing ear, Pleased a simple tale to hear—
+Children three that nestle near,  
+Eager eye and willing ear,  
+Pleased a simple tale to hear—
 
-Long has paled that sunny sky: Echoes fade and memories die. Autumn frosts have slain July.
+Long has paled that sunny sky:  
+Echoes fade and memories die.  
+Autumn frosts have slain July.
 
-Still she haunts me, phantomwise, Alice moving under skies Never seen by waking eyes.
+Still she haunts me, phantomwise,  
+Alice moving under skies  
+Never seen by waking eyes.
 
-Children yet, the tale to hear, Eager eye and willing ear, Lovingly shall nestle near.
+Children yet, the tale to hear,  
+Eager eye and willing ear,  
+Lovingly shall nestle near.
 
-In a Wonderland they lie, Dreaming as the days go by, Dreaming as the summers die:
+In a Wonderland they lie,  
+Dreaming as the days go by,  
+Dreaming as the summers die:
 
-Ever drifting down the stream— Lingering in the golden gleam— Life, what is it but a dream?
+Ever drifting down the stream—  
+Lingering in the golden gleam—  
+Life, what is it but a dream?
 
 THE END
 

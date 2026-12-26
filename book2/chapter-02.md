@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “You may call it ‘nonsense’ if you like,” she said, “but I’ve heard nonsense, compared with which that would be as sensible as a dictionary!”
 
-*About 14 min read · 2,814 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 14 min read · 2,814 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “It’s my own invention.”
 
-*About 20 min read · 4,005 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 20 min read · 4,005 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > Now, if you’ll only attend, Kitty, and not talk so much, I’ll tell you all my ideas about Looking-glass House.
 
-*About 16 min read · 3,215 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 16 min read · 3,215 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

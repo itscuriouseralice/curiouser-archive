@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “The rule is, jam to-morrow and jam yesterday—but never jam to-day.”
 
-*About 16 min read · 3,107 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 16 min read · 3,107 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

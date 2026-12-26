@@ -1,8 +1,10 @@
 # Read Alice — Both Books
 
-Two books. One rabbit hole, one mirror. Read them here, chapter by chapter,
-with Tenniel's illustrations referenced where they appeared in the original
-editions — a calmer reading experience than a raw scan.
+I was seven for the first one. I'm grown now — start with the fall.
+
+Two books. One rabbit hole, one mirror. Read them here, chapter by chapter.
+Tenniel's originals are catalogued separately — a calmer reading experience
+than a raw scan.
 
 > “Curiouser and curiouser!” — and then, six years later, through the glass.
 
@@ -52,7 +54,7 @@ Chess, mirror-logic, Humpty Dumpty, and the question of who dreamed it all.
 ## How to read
 
 - One chapter a day is the house rule. They were written to be savoured.
-- Illustration notes mark where Tenniel's engravings sat in the originals;
+- Tenniel's engravings are listed in [the 42 illustrations](../tenniel-42.md);
   scanned originals are linked in [sources](../sources.md).
 - Both texts: Project Gutenberg #11 and #12, public domain in the USA.
   Carroll died 1898; Tenniel died 1914. Rights notes: [rights](../rights.md).

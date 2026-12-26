@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “Contrariwise,” continued Tweedledee, “if it was so, it might be; and if it were so, it would be; but as it isn’t, it ain’t. That’s logic.”
 
-*About 14 min read · 2,859 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 14 min read · 2,859 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

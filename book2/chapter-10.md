@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > She took her off the table as she spoke, and shook her backwards and forwards with all her might.
 
-*About 1 min read · 55 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 1 min read · 55 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

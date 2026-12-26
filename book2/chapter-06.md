@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “When I use a word,” Humpty Dumpty said, in rather a scornful tone, “it means just what I choose it to mean—neither more nor less.”
 
-*About 15 min read · 2,940 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 15 min read · 2,940 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 
@@ -31,7 +31,10 @@ It might have been written a hundred times, easily, on that enormous face. Humpt
 
 Alice didn’t know what to say to this: it wasn’t at all like conversation, she thought, as he never said anything to _her_; in fact, his last remark was evidently addressed to a tree—so she stood and softly repeated to herself:—
 
-“Humpty Dumpty sat on a wall: Humpty Dumpty had a great fall. All the King’s horses and all the King’s men Couldn’t put Humpty Dumpty in his place again.”
+“Humpty Dumpty sat on a wall:  
+Humpty Dumpty had a great fall.  
+All the King’s horses and all the King’s men  
+Couldn’t put Humpty Dumpty in his place again.”
 
 “That last line is much too long for the poetry,” she added, almost out loud, forgetting that Humpty Dumpty would hear her.
 

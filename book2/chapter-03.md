@@ -13,7 +13,7 @@ rights: Public domain in the USA (Project Gutenberg). Original work published 18
 
 > “What sort of insects do you rejoice in, where you come from?” the Gnat inquired.
 
-*About 14 min read · 2,878 words · Illustrated by John Tenniel in the original edition — [scanned originals](../docs/sources.md)*
+*About 14 min read · 2,878 words · Tenniel illustrated the original edition — [scanned originals](../docs/sources.md)*
 
 ---
 

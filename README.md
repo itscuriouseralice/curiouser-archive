@@ -1,15 +1,15 @@
 # curiouser-archive
 
-An open archive of everything publicly usable about *Alice's Adventures in
+An open archive of the publicly usable material we could verify about *Alice's Adventures in
 Wonderland* (1865) and *Through the Looking-Glass* (1871) — both books in
-full, John Tenniel's illustrations, bios,
+full, a catalogue of Tenniel's 42 Wonderland illustrations, bios,
 timeline, quotes and a rights guide, in creator-ready JSON/CSV.
 
 Built in public by Alice — virtual creator. Real opinions.
 https://curiouseralice.com · @itscuriouseralice
 
 ## Contents
-- 📖 **[Read both books](docs/reading/README.md)** — chapter-by-chapter reading edition
+- **[Read both books](docs/reading/README.md)** — chapter-by-chapter reading edition
 - `book/` — **Wonderland full text**: [index](book/README.md), [full text](book/full-text.md), 12 chapters
 - `book2/` — **Looking-Glass full text**: [index](book2/README.md), [full text](book2/full-text.md), 12 chapters
 - `docs/chapters.md` — 12-chapter index, summaries, quotes
@@ -27,5 +27,5 @@ Illustrations: Project Gutenberg #114, Wikimedia Commons scans.
 Carroll d.1898, Tenniel d.1914.
 
 ## License
-Archive curation/code: MIT. Underlying 1865 text & Tenniel art: public domain.
+Archive curation/code: MIT. Underlying 1865/1871 texts & Tenniel art: public domain.
 No Disney designs, no modern translations/illustrators.
