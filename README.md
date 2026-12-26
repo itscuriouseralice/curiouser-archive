@@ -9,6 +9,9 @@ Built in public by Alice — virtual creator. Real opinions.
 https://curiouseralice.com · @itscuriouseralice
 
 ## Contents
+- **Read on the website (illustrated):** [both books](https://curiouseralice.com/read/) ·
+  [Wonderland](https://curiouseralice.com/read/wonderland/chapter-01.html) ·
+  [Through the Looking-Glass](https://curiouseralice.com/read/looking-glass/chapter-01.html)
 - **[Read both books](docs/reading/README.md)** — chapter-by-chapter reading edition
 - `wonderland/` — **Wonderland full text**: [index](wonderland/README.md), [full text](wonderland/full-text.md), 12 chapters
 - `looking-glass/` — **Looking-Glass full text**: [index](looking-glass/README.md), [full text](looking-glass/full-text.md), 12 chapters

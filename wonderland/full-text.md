@@ -89,21 +89,15 @@ Alice took up the fan and gloves, and, as the hall was very hot, she kept fannin
 
 “I’m sure I’m not Ada,” she said, “for her hair goes in such long ringlets, and mine doesn’t go in ringlets at all; and I’m sure I can’t be Mabel, for I know all sorts of things, and she, oh! she knows such a very little! Besides, *she’s* she, and *I’m* I, and—oh dear, how puzzling it all is! I’ll try if I know all the things I used to know. Let me see: four times five is twelve, and four times six is thirteen, and four times seven is—oh dear! I shall never get to twenty at that rate! However, the Multiplication Table doesn’t signify: let’s try Geography. London is the capital of Paris, and Paris is the capital of Rome, and Rome—no, *that’s* all wrong, I’m certain! I must have been changed for Mabel! I’ll try and say ‘*How doth the little*—’” and she crossed her hands on her lap as if she were saying lessons, and began to repeat it, but her voice sounded hoarse and strange, and the words did not come the same as they used to do:—
 
-“How doth the little crocodile
+“How doth the little crocodile  
+&nbsp;&nbsp;&nbsp;&nbsp;Improve his shining tail,  
+And pour the waters of the Nile  
+&nbsp;&nbsp;&nbsp;&nbsp;On every golden scale!
 
-                Improve his shining tail,
-
-And pour the waters of the Nile
-
-                On every golden scale!
-
-“How cheerfully he seems to grin,
-
-                How neatly spread his claws,
-
-And welcome little fishes in
-
-                With gently smiling jaws!”
+“How cheerfully he seems to grin,  
+&nbsp;&nbsp;&nbsp;&nbsp;How neatly spread his claws,  
+And welcome little fishes in  
+&nbsp;&nbsp;&nbsp;&nbsp;With gently smiling jaws!”
 
 “I’m sure those are not the right words,” said poor Alice, and her eyes filled with tears again as she went on, “I must be Mabel after all, and I shall have to go and live in that poky little house, and have next to no toys to play with, and oh! ever so many lessons to learn! No, I’ve made up my mind about it; if I’m Mabel, I’ll stay down here! It’ll be no use their putting their heads down and saying ‘Come up again, dear!’ I shall only look up and say ‘Who am I then? Tell me that first, and then, if I like being that person, I’ll come up: if not, I’ll stay down here till I’m somebody else’—but, oh dear!” cried Alice, with a sudden burst of tears, “I do wish they *would* put their heads down! I am so *very* tired of being all alone here!”
 
@@ -369,69 +363,45 @@ Alice thought she might as well wait, as she had nothing else to do, and perhaps
 
 Alice folded her hands, and began:—
 
-“You are old, Father William,” the young man said,
+“You are old, Father William,” the young man said,  
+&nbsp;&nbsp;&nbsp;&nbsp;“And your hair has become very white;  
+And yet you incessantly stand on your head—  
+&nbsp;&nbsp;&nbsp;&nbsp;Do you think, at your age, it is right?”
 
-                “And your hair has become very white;
+“In my youth,” Father William replied to his son,  
+&nbsp;&nbsp;&nbsp;&nbsp;“I feared it might injure the brain;  
+But, now that I’m perfectly sure I have none,  
+&nbsp;&nbsp;&nbsp;&nbsp;Why, I do it again and again.”
 
-And yet you incessantly stand on your head—
+“You are old,” said the youth, “as I mentioned before,  
+&nbsp;&nbsp;&nbsp;&nbsp;And have grown most uncommonly fat;  
+Yet you turned a back-somersault in at the door—  
+&nbsp;&nbsp;&nbsp;&nbsp;Pray, what is the reason of that?”
 
-                Do you think, at your age, it is right?”
+“In my youth,” said the sage, as he shook his grey locks,  
+&nbsp;&nbsp;&nbsp;&nbsp;“I kept all my limbs very supple  
+By the use of this ointment—one shilling the box—  
+&nbsp;&nbsp;&nbsp;&nbsp;Allow me to sell you a couple?”
 
-“In my youth,” Father William replied to his son,
+“You are old,” said the youth, “and your jaws are too weak  
+&nbsp;&nbsp;&nbsp;&nbsp;For anything tougher than suet;  
+Yet you finished the goose, with the bones and the beak—  
+&nbsp;&nbsp;&nbsp;&nbsp;Pray, how did you manage to do it?”
 
-                “I feared it might injure the brain;
+“In my youth,” said his father, “I took to the law,  
+&nbsp;&nbsp;&nbsp;&nbsp;And argued each case with my wife;  
+And the muscular strength, which it gave to my jaw,  
+&nbsp;&nbsp;&nbsp;&nbsp;Has lasted the rest of my life.”
 
-But, now that I’m perfectly sure I have none,
+“You are old,” said the youth, “one would hardly suppose  
+&nbsp;&nbsp;&nbsp;&nbsp;That your eye was as steady as ever;  
+Yet you balanced an eel on the end of your nose—  
+&nbsp;&nbsp;&nbsp;&nbsp;What made you so awfully clever?”
 
-                Why, I do it again and again.”
-
-“You are old,” said the youth, “as I mentioned before,
-
-                And have grown most uncommonly fat;
-
-Yet you turned a back-somersault in at the door—
-
-                Pray, what is the reason of that?”
-
-“In my youth,” said the sage, as he shook his grey locks,
-
-                “I kept all my limbs very supple
-
-By the use of this ointment—one shilling the box—
-
-                Allow me to sell you a couple?”
-
-“You are old,” said the youth, “and your jaws are too weak
-
-                For anything tougher than suet;
-
-Yet you finished the goose, with the bones and the beak—
-
-                Pray, how did you manage to do it?”
-
-“In my youth,” said his father, “I took to the law,
-
-                And argued each case with my wife;
-
-And the muscular strength, which it gave to my jaw,
-
-                Has lasted the rest of my life.”
-
-“You are old,” said the youth, “one would hardly suppose
-
-                That your eye was as steady as ever;
-
-Yet you balanced an eel on the end of your nose—
-
-                What made you so awfully clever?”
-
-“I have answered three questions, and that is enough,”
-
-                Said his father; “don’t give yourself airs!
-
-Do you think I can listen all day to such stuff?
-
-                Be off, or I’ll kick you down stairs!”
+“I have answered three questions, and that is enough,”  
+&nbsp;&nbsp;&nbsp;&nbsp;Said his father; “don’t give yourself airs!  
+Do you think I can listen all day to such stuff?  
+&nbsp;&nbsp;&nbsp;&nbsp;Be off, or I’ll kick you down stairs!”
 
 “That is not said right,” said the Caterpillar.
 
@@ -589,32 +559,21 @@ Alice glanced rather anxiously at the cook, to see if she meant to take the hint
 
 “Oh, don’t bother *me*,” said the Duchess; “I never could abide figures!” And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:
 
-“Speak roughly to your little boy,
-
-                And beat him when he sneezes:
-
-He only does it to annoy,
-
-                Because he knows it teases.”
-
-CHORUS.
-
-(In which the cook and the baby joined):
-
+“Speak roughly to your little boy,  
+&nbsp;&nbsp;&nbsp;&nbsp;And beat him when he sneezes:  
+He only does it to annoy,  
+&nbsp;&nbsp;&nbsp;&nbsp;Because he knows it teases.”  
+CHORUS.  
+(In which the cook and the baby joined):  
 “Wow! wow! wow!”
 
 While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—
 
-“I speak severely to my boy,
-
-                I beat him when he sneezes;
-
-For he can thoroughly enjoy
-
-                The pepper when he pleases!”
-
-CHORUS.
-
+“I speak severely to my boy,  
+&nbsp;&nbsp;&nbsp;&nbsp;I beat him when he sneezes;  
+For he can thoroughly enjoy  
+&nbsp;&nbsp;&nbsp;&nbsp;The pepper when he pleases!”  
+CHORUS.  
 “Wow! wow! wow!”
 
 “Here! you may nurse it a bit, if you like!” the Duchess said to Alice, flinging the baby at her as she spoke. “I must go and get ready to play croquet with the Queen,” and she hurried out of the room. The cook threw a frying-pan after her as she went out, but it just missed her.
@@ -791,21 +750,15 @@ Alice sighed wearily. “I think you might do something better with the time,”
 
 The Hatter shook his head mournfully. “Not I!” he replied. “We quarrelled last March—just before *he* went mad, you know—” (pointing with his tea spoon at the March Hare,) “—it was at the great concert given by the Queen of Hearts, and I had to sing
 
-‘Twinkle, twinkle, little bat!
-
-How I wonder what you’re at!’
-
-You know the song, perhaps?”
-
+‘Twinkle, twinkle, little bat!  
+How I wonder what you’re at!’  
+You know the song, perhaps?”  
 “I’ve heard something like it,” said Alice.
 
-“It goes on, you know,” the Hatter continued, “in this way:—
-
-‘Up above the world you fly,
-
-Like a tea-tray in the sky.
-
-                                                                                Twinkle, twinkle—’”
+“It goes on, you know,” the Hatter continued, “in this way:—  
+‘Up above the world you fly,  
+Like a tea-tray in the sky.  
+&nbsp;&nbsp;&nbsp;&nbsp;Twinkle, twinkle—’”
 
 Here the Dormouse shook itself, and began singing in its sleep “*Twinkle, twinkle, twinkle, twinkle*—” and went on so long that they had to pinch it to make it stop.
 
@@ -1451,41 +1404,23 @@ And concluded the banquet—]
 
 The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—
 
-“Beautiful Soup, so rich and green,
-
-Waiting in a hot tureen!
-
-Who for such dainties would not stoop?
-
-Soup of the evening, beautiful Soup!
-
-Soup of the evening, beautiful Soup!
-
-                Beau—ootiful Soo—oop!
-
-                Beau—ootiful Soo—oop!
-
-Soo—oop of the e—e—evening,
-
-                Beautiful, beautiful Soup!
-
-“Beautiful Soup! Who cares for fish,
-
-Game, or any other dish?
-
-Who would not give all else for two p
-
-ennyworth only of beautiful Soup?
-
-Pennyworth only of beautiful Soup?
-
-                Beau—ootiful Soo—oop!
-
-                Beau—ootiful Soo—oop!
-
-Soo—oop of the e—e—evening,
-
-                Beautiful, beauti—FUL SOUP!”
+“Beautiful Soup, so rich and green,  
+Waiting in a hot tureen!  
+Who for such dainties would not stoop?  
+Soup of the evening, beautiful Soup!  
+Soup of the evening, beautiful Soup!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beautiful Soup!  
+“Beautiful Soup! Who cares for fish,  
+Game, or any other dish?  
+Who would not give all else for two pennyworth only of beautiful Soup?  
+Pennyworth only of beautiful Soup?  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beauti—FUL SOUP!”
 
 “Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance.
 
@@ -1493,9 +1428,8 @@ Soo—oop of the e—e—evening,
 
 “What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—
 
-“Soo—oop of the e—e—evening,
-
-                Beautiful, beautiful Soup!”
+“Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beautiful Soup!”
 
 ## CHAPTER XI. Who Stole the Tarts?
 
@@ -1521,13 +1455,10 @@ One of the jurors had a pencil that squeaked. This of course, Alice could *not* 
 
 On this the White Rabbit blew three blasts on the trumpet, and then unrolled the parchment scroll, and read as follows:—
 
-“The Queen of Hearts, she made some tarts,
-
-                All on a summer day:
-
-The Knave of Hearts, he stole those tarts,
-
-                And took them quite away!”
+“The Queen of Hearts, she made some tarts,  
+&nbsp;&nbsp;&nbsp;&nbsp;All on a summer day:  
+The Knave of Hearts, he stole those tarts,  
+&nbsp;&nbsp;&nbsp;&nbsp;And took them quite away!”
 
 “Consider your verdict,” the King said to the jury.
 
@@ -1735,53 +1666,35 @@ The White Rabbit put on his spectacles. “Where shall I begin, please your Maje
 
 These were the verses the White Rabbit read:—
 
-“They told me you had been to her,
+“They told me you had been to her,  
+&nbsp;&nbsp;&nbsp;&nbsp;And mentioned me to him:  
+She gave me a good character,  
+&nbsp;&nbsp;&nbsp;&nbsp;But said I could not swim.
 
-                And mentioned me to him:
+He sent them word I had not gone  
+&nbsp;&nbsp;&nbsp;&nbsp;(We know it to be true):  
+If she should push the matter on,  
+&nbsp;&nbsp;&nbsp;&nbsp;What would become of you?
 
-She gave me a good character,
+I gave her one, they gave him two,  
+&nbsp;&nbsp;&nbsp;&nbsp;You gave us three or more;  
+They all returned from him to you,  
+&nbsp;&nbsp;&nbsp;&nbsp;Though they were mine before.
 
-                But said I could not swim.
+If I or she should chance to be  
+&nbsp;&nbsp;&nbsp;&nbsp;Involved in this affair,  
+He trusts to you to set them free,  
+&nbsp;&nbsp;&nbsp;&nbsp;Exactly as we were.
 
-He sent them word I had not gone
+My notion was that you had been  
+&nbsp;&nbsp;&nbsp;&nbsp;(Before she had this fit)  
+An obstacle that came between  
+&nbsp;&nbsp;&nbsp;&nbsp;Him, and ourselves, and it.
 
-                (We know it to be true):
-
-If she should push the matter on,
-
-                What would become of you?
-
-I gave her one, they gave him two,
-
-                You gave us three or more;
-
-They all returned from him to you,
-
-                Though they were mine before.
-
-If I or she should chance to be
-
-                Involved in this affair,
-
-He trusts to you to set them free,
-
-                Exactly as we were.
-
-My notion was that you had been
-
-                (Before she had this fit)
-
-An obstacle that came between
-
-                Him, and ourselves, and it.
-
-Don’t let him know she liked them best,
-
-                For this must ever be
-
-A secret, kept from all the rest,
-
-                Between yourself and me.”
+Don’t let him know she liked them best,  
+&nbsp;&nbsp;&nbsp;&nbsp;For this must ever be  
+A secret, kept from all the rest,  
+&nbsp;&nbsp;&nbsp;&nbsp;Between yourself and me.”
 
 “That’s the most important piece of evidence we’ve heard yet,” said the King, rubbing his hands; “so now let the jury—”
 

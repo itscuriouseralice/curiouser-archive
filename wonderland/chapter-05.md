@@ -63,73 +63,49 @@ Alice thought she might as well wait, as she had nothing else to do, and perhaps
 
 Alice folded her hands, and began:—
 
-“You are old, Father William,” the young man said,
+“You are old, Father William,” the young man said,  
+&nbsp;&nbsp;&nbsp;&nbsp;“And your hair has become very white;  
+And yet you incessantly stand on your head—  
+&nbsp;&nbsp;&nbsp;&nbsp;Do you think, at your age, it is right?”
 
-                “And your hair has become very white;
-
-And yet you incessantly stand on your head—
-
-                Do you think, at your age, it is right?”
-
-“In my youth,” Father William replied to his son,
-
-                “I feared it might injure the brain;
-
-But, now that I’m perfectly sure I have none,
-
-                Why, I do it again and again.”
+“In my youth,” Father William replied to his son,  
+&nbsp;&nbsp;&nbsp;&nbsp;“I feared it might injure the brain;  
+But, now that I’m perfectly sure I have none,  
+&nbsp;&nbsp;&nbsp;&nbsp;Why, I do it again and again.”
 
 ![Caterpillar — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_15.png?width=700)
 
 *Caterpillar — John Tenniel, 1865*
 
-“You are old,” said the youth, “as I mentioned before,
+“You are old,” said the youth, “as I mentioned before,  
+&nbsp;&nbsp;&nbsp;&nbsp;And have grown most uncommonly fat;  
+Yet you turned a back-somersault in at the door—  
+&nbsp;&nbsp;&nbsp;&nbsp;Pray, what is the reason of that?”
 
-                And have grown most uncommonly fat;
+“In my youth,” said the sage, as he shook his grey locks,  
+&nbsp;&nbsp;&nbsp;&nbsp;“I kept all my limbs very supple  
+By the use of this ointment—one shilling the box—  
+&nbsp;&nbsp;&nbsp;&nbsp;Allow me to sell you a couple?”
 
-Yet you turned a back-somersault in at the door—
+“You are old,” said the youth, “and your jaws are too weak  
+&nbsp;&nbsp;&nbsp;&nbsp;For anything tougher than suet;  
+Yet you finished the goose, with the bones and the beak—  
+&nbsp;&nbsp;&nbsp;&nbsp;Pray, how did you manage to do it?”
 
-                Pray, what is the reason of that?”
+“In my youth,” said his father, “I took to the law,  
+&nbsp;&nbsp;&nbsp;&nbsp;And argued each case with my wife;  
+And the muscular strength, which it gave to my jaw,  
+&nbsp;&nbsp;&nbsp;&nbsp;Has lasted the rest of my life.”
 
-“In my youth,” said the sage, as he shook his grey locks,
+“You are old,” said the youth, “one would hardly suppose  
+&nbsp;&nbsp;&nbsp;&nbsp;That your eye was as steady as ever;  
+Yet you balanced an eel on the end of your nose—  
+&nbsp;&nbsp;&nbsp;&nbsp;What made you so awfully clever?”
 
-                “I kept all my limbs very supple
-
-By the use of this ointment—one shilling the box—
-
-                Allow me to sell you a couple?”
-
-“You are old,” said the youth, “and your jaws are too weak
-
-                For anything tougher than suet;
-
-Yet you finished the goose, with the bones and the beak—
-
-                Pray, how did you manage to do it?”
-
-“In my youth,” said his father, “I took to the law,
-
-                And argued each case with my wife;
-
-And the muscular strength, which it gave to my jaw,
-
-                Has lasted the rest of my life.”
-
-“You are old,” said the youth, “one would hardly suppose
-
-                That your eye was as steady as ever;
-
-Yet you balanced an eel on the end of your nose—
-
-                What made you so awfully clever?”
-
-“I have answered three questions, and that is enough,”
-
-                Said his father; “don’t give yourself airs!
-
-Do you think I can listen all day to such stuff?
-
-                Be off, or I’ll kick you down stairs!”
+“I have answered three questions, and that is enough,”  
+&nbsp;&nbsp;&nbsp;&nbsp;Said his father; “don’t give yourself airs!  
+Do you think I can listen all day to such stuff?  
+&nbsp;&nbsp;&nbsp;&nbsp;Be off, or I’ll kick you down stairs!”
 
 “That is not said right,” said the Caterpillar.
 

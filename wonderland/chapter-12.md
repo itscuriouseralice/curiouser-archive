@@ -95,57 +95,35 @@ The White Rabbit put on his spectacles. “Where shall I begin, please your Maje
 
 These were the verses the White Rabbit read:—
 
-“They told me you had been to her,
-
-                And mentioned me to him:
-
-She gave me a good character,
-
-                But said I could not swim.
-
-He sent them word I had not gone
-
-                (We know it to be true):
+“They told me you had been to her,  
+&nbsp;&nbsp;&nbsp;&nbsp;And mentioned me to him:  
+She gave me a good character,  
+&nbsp;&nbsp;&nbsp;&nbsp;But said I could not swim.  
+He sent them word I had not gone  
+&nbsp;&nbsp;&nbsp;&nbsp;(We know it to be true):
 
 ![King ponders — John Tenniel, 1865](https://commons.wikimedia.org/wiki/Special:FilePath/Alice_par_John_Tenniel_41.png?width=700)
 
 *King ponders — John Tenniel, 1865*
 
-If she should push the matter on,
-
-                What would become of you?
-
-I gave her one, they gave him two,
-
-                You gave us three or more;
-
-They all returned from him to you,
-
-                Though they were mine before.
-
-If I or she should chance to be
-
-                Involved in this affair,
-
-He trusts to you to set them free,
-
-                Exactly as we were.
-
-My notion was that you had been
-
-                (Before she had this fit)
-
-An obstacle that came between
-
-                Him, and ourselves, and it.
-
-Don’t let him know she liked them best,
-
-                For this must ever be
-
-A secret, kept from all the rest,
-
-                Between yourself and me.”
+If she should push the matter on,  
+&nbsp;&nbsp;&nbsp;&nbsp;What would become of you?  
+I gave her one, they gave him two,  
+&nbsp;&nbsp;&nbsp;&nbsp;You gave us three or more;  
+They all returned from him to you,  
+&nbsp;&nbsp;&nbsp;&nbsp;Though they were mine before.  
+If I or she should chance to be  
+&nbsp;&nbsp;&nbsp;&nbsp;Involved in this affair,  
+He trusts to you to set them free,  
+&nbsp;&nbsp;&nbsp;&nbsp;Exactly as we were.  
+My notion was that you had been  
+&nbsp;&nbsp;&nbsp;&nbsp;(Before she had this fit)  
+An obstacle that came between  
+&nbsp;&nbsp;&nbsp;&nbsp;Him, and ourselves, and it.  
+Don’t let him know she liked them best,  
+&nbsp;&nbsp;&nbsp;&nbsp;For this must ever be  
+A secret, kept from all the rest,  
+&nbsp;&nbsp;&nbsp;&nbsp;Between yourself and me.”
 
 “That’s the most important piece of evidence we’ve heard yet,” said the King, rubbing his hands; “so now let the jury—”
 

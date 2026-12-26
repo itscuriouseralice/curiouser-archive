@@ -227,41 +227,23 @@ And concluded the banquet—]
 
 The Mock Turtle sighed deeply, and began, in a voice sometimes choked with sobs, to sing this:—
 
-“Beautiful Soup, so rich and green,
-
-Waiting in a hot tureen!
-
-Who for such dainties would not stoop?
-
-Soup of the evening, beautiful Soup!
-
-Soup of the evening, beautiful Soup!
-
-                Beau—ootiful Soo—oop!
-
-                Beau—ootiful Soo—oop!
-
-Soo—oop of the e—e—evening,
-
-                Beautiful, beautiful Soup!
-
-“Beautiful Soup! Who cares for fish,
-
-Game, or any other dish?
-
-Who would not give all else for two p
-
-ennyworth only of beautiful Soup?
-
-Pennyworth only of beautiful Soup?
-
-                Beau—ootiful Soo—oop!
-
-                Beau—ootiful Soo—oop!
-
-Soo—oop of the e—e—evening,
-
-                Beautiful, beauti—FUL SOUP!”
+“Beautiful Soup, so rich and green,  
+Waiting in a hot tureen!  
+Who for such dainties would not stoop?  
+Soup of the evening, beautiful Soup!  
+Soup of the evening, beautiful Soup!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beautiful Soup!  
+“Beautiful Soup! Who cares for fish,  
+Game, or any other dish?  
+Who would not give all else for two pennyworth only of beautiful Soup?  
+Pennyworth only of beautiful Soup?  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+&nbsp;&nbsp;&nbsp;&nbsp;Beau—ootiful Soo—oop!  
+Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beauti—FUL SOUP!”
 
 “Chorus again!” cried the Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!” was heard in the distance.
 
@@ -269,6 +251,5 @@ Soo—oop of the e—e—evening,
 
 “What trial is it?” Alice panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more faintly came, carried on the breeze that followed them, the melancholy words:—
 
-“Soo—oop of the e—e—evening,
-
-                Beautiful, beautiful Soup!”
+“Soo—oop of the e—e—evening,  
+&nbsp;&nbsp;&nbsp;&nbsp;Beautiful, beautiful Soup!”

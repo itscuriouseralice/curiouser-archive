@@ -129,7 +129,7 @@ Like a tea-tray in the sky.
 
 *Hatter — John Tenniel, 1865*
 
-                                                                                Twinkle, twinkle—’”
+&nbsp;&nbsp;&nbsp;&nbsp;Twinkle, twinkle—’”
 
 Here the Dormouse shook itself, and began singing in its sleep “*Twinkle, twinkle, twinkle, twinkle*—” and went on so long that they had to pinch it to make it stop.
 

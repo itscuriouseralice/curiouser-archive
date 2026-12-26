@@ -89,18 +89,12 @@ Alice glanced rather anxiously at the cook, to see if she meant to take the hint
 
 “Oh, don’t bother *me*,” said the Duchess; “I never could abide figures!” And with that she began nursing her child again, singing a sort of lullaby to it as she did so, and giving it a violent shake at the end of every line:
 
-“Speak roughly to your little boy,
-
-                And beat him when he sneezes:
-
-He only does it to annoy,
-
-                Because he knows it teases.”
-
-CHORUS.
-
-(In which the cook and the baby joined):
-
+“Speak roughly to your little boy,  
+&nbsp;&nbsp;&nbsp;&nbsp;And beat him when he sneezes:  
+He only does it to annoy,  
+&nbsp;&nbsp;&nbsp;&nbsp;Because he knows it teases.”  
+CHORUS.  
+(In which the cook and the baby joined):  
 “Wow! wow! wow!”
 
 While the Duchess sang the second verse of the song, she kept tossing the baby violently up and down, and the poor little thing howled so, that Alice could hardly hear the words:—
@@ -111,14 +105,10 @@ While the Duchess sang the second verse of the song, she kept tossing the baby v
 
 *Alice and the pig — John Tenniel, 1865*
 
-                I beat him when he sneezes;
-
-For he can thoroughly enjoy
-
-                The pepper when he pleases!”
-
-CHORUS.
-
+&nbsp;&nbsp;&nbsp;&nbsp;I beat him when he sneezes;  
+For he can thoroughly enjoy  
+&nbsp;&nbsp;&nbsp;&nbsp;The pepper when he pleases!”  
+CHORUS.  
 “Wow! wow! wow!”
 
 “Here! you may nurse it a bit, if you like!” the Duchess said to Alice, flinging the baby at her as she spoke. “I must go and get ready to play croquet with the Queen,” and she hurried out of the room. The cook threw a frying-pan after her as she went out, but it just missed her.
